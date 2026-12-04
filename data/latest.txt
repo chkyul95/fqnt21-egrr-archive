@@ -1,22 +1,5 @@
 Bulletinset for METAREA 1
-Edition date (UTC): 2026-12-03 20:25:26
-============================
-HIGH SEAS WARNING
-============================
-WONT54 EGRR 031959
-
-SECURITE
-
-
-
-
-
-
-
-
-
-NO STORMS=
-
+Edition date (UTC): 2026-12-04 06:25:25
 ============================
 HIGH SEAS FORECAST
 ============================
