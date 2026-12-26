@@ -1,24 +1,5 @@
 Bulletinset for METAREA 1
-Edition date (UTC): 2026-12-26 08:25:24
-============================
-HIGH SEAS WARNING
-============================
-WONT54 EGRR 260800
-
-SECURITE
-
-
-
-
-
-
-
-
-
-STORM WARNING
-
-NORTHERLY OR NORTHEASTERLY WINDS WILL CONTINUE TO REACH STORM FORCE 10 OR VIOLENT STORM FORCE 11 IN THE NORTHEAST OF DENMARK STRAIT, WITHIN 50 MILES FROM THE ICE EDGE, UNTIL 261500UTC
-
+Edition date (UTC): 2026-12-26 17:45:50
 ============================
 HIGH SEAS FORECAST
 ============================
