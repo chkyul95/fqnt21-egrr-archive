@@ -1,24 +1,5 @@
 Bulletinset for METAREA 1
-Edition date (UTC): 2027-01-01 08:25:21
-============================
-HIGH SEAS WARNING
-============================
-WONT54 EGRR 010759
-
-SECURITE
-
-
-
-
-
-
-
-
-
-STORM WARNING
-
-AT 010000UTC, LOW 54 NORTH 13 WEST 987 EXPECTED 52 NORTH 11 EAST 978 BY 020000UTC. WIND ARE EXPECTED TO REACH STORM FORCE 10 IN THE SOUTHERN QUADRANT FROM 010800UTC UNTIL 011100UTC
-
+Edition date (UTC): 2027-01-01 18:25:22
 ============================
 HIGH SEAS FORECAST
 ============================
